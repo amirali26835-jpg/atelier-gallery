@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بررسی حجم تصاویر | ATELIER</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#11120f;color:#f0efe8;font-family:Tahoma,Arial,sans-serif;line-height:2;padding:35px 18px}
+main{max-width:760px;margin:auto}.brand{font:900 13px Arial;letter-spacing:.2em;color:#d8ff3e}.panel{margin-top:24px;padding:28px;background:#f0efe8;color:#11120f;border-radius:4px}
+h1{font-size:27px;margin:0 0 8px}.lead{color:#62635b;font-size:13px}.drop{display:block;margin:22px 0;padding:30px 16px;border:2px dashed #999b8e;text-align:center;cursor:pointer;background:#fff}.drop input{display:block;margin:12px auto 0;max-width:100%}
+.note{font-size:12px;color:#62635b}.result{margin-top:16px}.file{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #ddd}.ok{color:#287b37;font-weight:bold}.bad{color:#c63827;font-weight:bold}.total{margin-top:20px;padding:14px;background:#e4e3d9;font-weight:bold}.hint{margin-top:22px;padding:14px;background:#d8ff3e;color:#11120f;font-size:12px}
+</style>
+</head>
+<body><main>
+<div class="brand">ATELIER / IMAGE CHECK</div>
+<section class="panel">
+<h1>بررسی حجم تصاویر</h1>
+<p class="lead">قبل از آپلود آثار در GitHub، تصاویر را اینجا انتخاب کن. هر تصویر باید حداکثر ۵ مگابایت باشد.</p>
+<label class="drop">انتخاب یک یا چند تصویر<input id="files" type="file" accept="image/*" multiple></label>
+<p class="note">این ابزار فقط حجم فایل‌ها را بررسی می‌کند و عکس‌ها را آپلود یا تغییر نمی‌دهد.</p>
+<div id="result" class="result"></div>
+<div class="hint">۵ مگابایت برای هر عکس به‌صورت جداگانه محاسبه می‌شود؛ تعداد عکس‌ها محدود نشده، اما مجموع حجمشان باید در فضای مخزن جا شود.</div>
+</section>
+</main>
+<script>
+const input=document.getElementById('files'),result=document.getElementById('result'),limit=5*1024*1024;
+input.addEventListener('change',()=>{
+ const files=[...input.files]; if(!files.length){result.innerHTML='';return;}
+ let total=0;
+ const rows=files.map(f=>{total+=f.size;const ok=f.size<=limit;return `<div class="file"><span>${f.name.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}</span><span class="${ok?'ok':'bad'}">${(f.size/1024/1024).toFixed(2)} MB — ${ok?'مجاز':'بیشتر از ۵ مگابایت'}</span></div>`;});
+ result.innerHTML=rows.join('')+`<div class="total">مجموع انتخاب‌شده: ${(total/1024/1024).toFixed(2)} MB</div>`;
+});
+</script></body></html>
