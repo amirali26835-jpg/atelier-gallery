@@ -1,51 +1,13 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f3ec">
-  <title>ATELIER | گالری آنلاین</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header class="topbar">
-  <a class="brand" href="#">ATELIER<span>.</span></a>
-  <nav><a href="#gallery">گالری</a><a href="#about">درباره</a><button id="adminOpen" class="quiet">ورود مدیران</button></nav>
-</header>
-<main>
-  <section class="hero">
-    <div><p class="eyebrow">فضایی برای خلاقیت</p><h1>جایی برای دیدن هنر،<br>احساس و خلاقیت</h1>
-    <p class="intro">گالری آنلاین ATELIER؛ مجموعه‌ای از نگاه‌ها، ایده‌ها و آثار هنری.</p>
-    <a class="primary" href="#gallery">دیدن گالری</a></div>
-    <div class="hero-art" aria-label="تصویر انتزاعی هنری"><span></span><i></i><b></b></div>
-  </section>
-  <section id="gallery" class="gallery-section">
-    <div class="section-head"><div><p class="eyebrow">مجموعه آثار</p><h2>گالری آثار</h2></div>
-      <input id="search" type="search" placeholder="جست‌وجوی آثار…" aria-label="جست‌وجو">
-    </div>
-    <div id="galleryGrid" class="gallery-grid"><p class="empty">هنوز اثری به گالری اضافه نشده است.</p></div>
-  </section>
-  <section id="about" class="about"><p class="eyebrow">درباره ATELIER</p><h2>هر اثر، یک روایت تازه</h2><p>این فضا برای نمایش و کشف آثار هنری ساخته شده است.</p></section>
-</main>
-<footer>© ATELIER — گالری آنلاین هنر</footer>
-
-<dialog id="adminDialog">
-  <button class="close" id="adminClose" aria-label="بستن">×</button>
-  <p class="eyebrow">بخش مدیریت</p><h2>مدیریت گالری</h2>
-  <p class="notice">این نسخه، پیش‌نمایش پنل مدیریت است. ورود امن دو مدیر و ذخیره‌سازی آنلاین باید پس از انتخاب سرویس و اتصال آن فعال شود؛ این فرم هنوز حساب واقعی ایجاد نمی‌کند.</p>
-  <div class="manager-list"><div><strong>مدیر ۱</strong><span>مدیر اصلی — حساب جداگانه</span></div><div><strong>مدیر ۲</strong><span>مدیر همکار — حساب جداگانه</span></div></div>
-  <form id="artForm">
-    <label>عنوان اثر<input id="artTitle" required maxlength="80" placeholder="مثلاً آرامش در رنگ‌ها"></label>
-    <label>نام هنرمند<input id="artist" maxlength="80" placeholder="نام هنرمند"></label>
-    <label>توضیحات<textarea id="description" rows="3" maxlength="500" placeholder="توضیح کوتاه درباره اثر"></textarea></label>
-    <label>انتخاب تصویر (حداکثر ۵ مگابایت)<input id="imageFile" type="file" accept="image/jpeg,image/png,image/webp"></label>
-    <p id="fileStatus" class="file-status">فرمت‌های مجاز: JPG، PNG و WebP. حجم هر فایل حداکثر ۵ مگابایت.</p>
-    <button class="primary" type="submit">پیش‌نمایش افزودن اثر</button>
-  </form>
-  <p class="smallprint">در این پیش‌نمایش، اثرها فقط در همین مرورگر نمایش داده می‌شوند و برای همه بازدیدکنندگان منتشر نمی‌شوند.</p>
-</dialog>
-<script src="app.js"></script>
-</body></html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101d2a"><title>ATELIER — Winter Art Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body><div class="glow g1"></div><div class="glow g2"></div>
+<header><a class="logo" href="#">ATELIER<span>✳</span></a><nav><a href="#gallery">گالری</a><a href="#about">داستان ما</a><a href="#visit">تماشا</a></nav><a class="discover" href="#gallery">کشف آثار ↙</a></header>
+<main><section class="hero"><div class="copy"><p class="eyebrow">✳　فصلِ آرامِ هنر</p><h1>زیبایی، در<br><em>سکوتِ زمستان.</em></h1><p class="intro">جایی برای مکث، تماشا و کشف نگاه‌هایی که جهان را کمی زیباتر می‌کنند.</p><a class="cta" href="#gallery"><b>↓</b> ورود به گالری</a><p class="note">●　یک گالری آنلاین برای نگاه‌های تازه</p></div>
+<div class="visual"><div class="moon"></div><div class="orbit o1"></div><div class="orbit o2"></div><div class="arch back"></div><div class="arch front"></div><div class="flakes"></div><div class="vlabel">ART IS A QUIET KIND OF MAGIC</div><div class="vfoot"><span>01 / 04</span><span>WINTER COLLECTION</span></div></div><div class="scroll">SCROLL TO EXPLORE　 ━━━━━　 ۰۱ — ۲۰۲۶</div></section>
+<section id="gallery" class="gallery"><div class="section-head"><div><p class="eyebrow">انتخابی از جهانِ هنر</p><h2>گالری <span>آثار</span></h2></div><p>هر اثر، پنجره‌ای‌ست به دنیایی دیگر.<br>آرام بگرد و چیزی برای خودت پیدا کن.</p></div>
+<div class="tools"><label>⌕ <input id="search" type="search" placeholder="نام اثر یا هنرمند را جست‌وجو کن..."></label><small id="count">۰ اثر</small></div><div id="grid" class="grid"></div></section>
+<section id="about" class="manifesto"><div class="quote">“</div><p class="eyebrow">نگاهی به ATELIER</p><h2>هنر، جایی‌ست که<br><em>احساس، شکل پیدا می‌کند.</em></h2><p>ما باور داریم هر تصویر می‌تواند مکثی کوتاه در شلوغی روزمره باشد؛ فرصتی برای دیدن، حس‌کردن و خیال‌پردازی.</p><div class="stamp">A PLACE<br>TO FEEL<br>ART.</div></section>
+<section id="visit" class="closing"><div>✳</div><p class="eyebrow">با آرامش تماشا کن</p><h2>گاهی یک نگاه،<br>تمامِ داستان است.</h2><a href="#gallery">بازگشت به گالری ↑</a></section></main>
+<footer><a class="logo" href="#">ATELIER<span>✳</span></a><span>ساخته‌شده برای دوست‌داران هنر</span><span>© ۲۰۲۶</span></footer><script src="app.js"></script></body></html>
