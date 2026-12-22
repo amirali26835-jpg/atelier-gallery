@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ec">
+  <title>ATELIER | گالری آنلاین</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#">ATELIER<span>.</span></a>
+  <nav><a href="#gallery">گالری</a><a href="#about">درباره</a><button id="adminOpen" class="quiet">ورود مدیران</button></nav>
+</header>
+<main>
+  <section class="hero">
+    <div><p class="eyebrow">فضایی برای خلاقیت</p><h1>جایی برای دیدن هنر،<br>احساس و خلاقیت</h1>
+    <p class="intro">گالری آنلاین ATELIER؛ مجموعه‌ای از نگاه‌ها، ایده‌ها و آثار هنری.</p>
+    <a class="primary" href="#gallery">دیدن گالری</a></div>
+    <div class="hero-art" aria-label="تصویر انتزاعی هنری"><span></span><i></i><b></b></div>
+  </section>
+  <section id="gallery" class="gallery-section">
+    <div class="section-head"><div><p class="eyebrow">مجموعه آثار</p><h2>گالری آثار</h2></div>
+      <input id="search" type="search" placeholder="جست‌وجوی آثار…" aria-label="جست‌وجو">
+    </div>
+    <div id="galleryGrid" class="gallery-grid"><p class="empty">هنوز اثری به گالری اضافه نشده است.</p></div>
+  </section>
+  <section id="about" class="about"><p class="eyebrow">درباره ATELIER</p><h2>هر اثر، یک روایت تازه</h2><p>این فضا برای نمایش و کشف آثار هنری ساخته شده است.</p></section>
+</main>
+<footer>© ATELIER — گالری آنلاین هنر</footer>
+
+<dialog id="adminDialog">
+  <button class="close" id="adminClose" aria-label="بستن">×</button>
+  <p class="eyebrow">بخش مدیریت</p><h2>مدیریت گالری</h2>
+  <p class="notice">این نسخه، پیش‌نمایش پنل مدیریت است. ورود امن دو مدیر و ذخیره‌سازی آنلاین باید پس از انتخاب سرویس و اتصال آن فعال شود؛ این فرم هنوز حساب واقعی ایجاد نمی‌کند.</p>
+  <div class="manager-list"><div><strong>مدیر ۱</strong><span>مدیر اصلی — حساب جداگانه</span></div><div><strong>مدیر ۲</strong><span>مدیر همکار — حساب جداگانه</span></div></div>
+  <form id="artForm">
+    <label>عنوان اثر<input id="artTitle" required maxlength="80" placeholder="مثلاً آرامش در رنگ‌ها"></label>
+    <label>نام هنرمند<input id="artist" maxlength="80" placeholder="نام هنرمند"></label>
+    <label>توضیحات<textarea id="description" rows="3" maxlength="500" placeholder="توضیح کوتاه درباره اثر"></textarea></label>
+    <label>انتخاب تصویر (حداکثر ۵ مگابایت)<input id="imageFile" type="file" accept="image/jpeg,image/png,image/webp"></label>
+    <p id="fileStatus" class="file-status">فرمت‌های مجاز: JPG، PNG و WebP. حجم هر فایل حداکثر ۵ مگابایت.</p>
+    <button class="primary" type="submit">پیش‌نمایش افزودن اثر</button>
+  </form>
+  <p class="smallprint">در این پیش‌نمایش، اثرها فقط در همین مرورگر نمایش داده می‌شوند و برای همه بازدیدکنندگان منتشر نمی‌شوند.</p>
+</dialog>
+<script src="app.js"></script>
+</body></html>
